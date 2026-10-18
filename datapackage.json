@@ -44,7 +44,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "schema": "schemas/spi_participants.schema.json",
-      "hash": "48165e2ff0e1c6575940e3e8c3ec6bc3df9e4b35045eadab2f6d1a344250ff89",
+      "hash": "898e0015f74e91e7f602d001697168622f52ad4bf9045cd30d101ca61557fc32",
       "bytes": 606420,
       "rows": 865
     },
@@ -54,7 +54,7 @@
       "format": "json",
       "mediatype": "application/json",
       "schema": "schemas/spi_participants.schema.json",
-      "hash": "85934badea6dad2d2eb56c9abda4ce237fd1f9575f4fedb3306e902d78d13834",
+      "hash": "9f9d6d686d736aea731f5f9b0fe377498192ebf103041d5e1169048f7e772276",
       "bytes": 1104922,
       "rows": 865
     },
@@ -64,7 +64,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "schema": "schemas/pix_active_participants.schema.json",
-      "hash": "44fd96dc2251a621b9a4ae1b3c83b6c5cee47fefc3b4003af5fa418b4b11282d",
+      "hash": "27d612db1a4b0a16c02414bc437f46423861290746f5ac293f479690c8c561f5",
       "bytes": 740398,
       "rows": 881
     },
@@ -74,7 +74,7 @@
       "format": "json",
       "mediatype": "application/json",
       "schema": "schemas/pix_active_participants.schema.json",
-      "hash": "56140e761833cbb5b4a6f47ed6c5555b7e96beace6cd3575edeed9225c4c82ce",
+      "hash": "339ef81a44182aaf4601892daf5f437912bfa6ab1d3feab860169eb651b037d8",
       "bytes": 1210248,
       "rows": 881
     },
@@ -84,7 +84,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "schema": "schemas/pix_in_adhesion.schema.json",
-      "hash": "9857d85be9a979bac5cf2c16898b9bc020e3ba794f69cb268fe67567ed2fc411",
+      "hash": "11afbfe717a88266287a11d8c58cd1433c6b5bf1b55193be43e2b473d0ac6b93",
       "bytes": 13385,
       "rows": 17
     },
@@ -94,7 +94,7 @@
       "format": "json",
       "mediatype": "application/json",
       "schema": "schemas/pix_in_adhesion.schema.json",
-      "hash": "bafc2077e74c18a3acc9db8d83d69fe338d9fdc91d033081c4107361dc375758",
+      "hash": "ee33b0a9d13c64c0579c825901a2d31ce26e735fe9686ba692cea12118c93925",
       "bytes": 21291,
       "rows": 17
     },
@@ -104,7 +104,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "schema": "schemas/catalog_crosswalk.schema.json",
-      "hash": "f61c9d968f1085ba88bf21c5790b23581307dfbbd645122d40735b76f871e36d",
+      "hash": "e8c04fd0bbcfa4d77529751afcd9e1577e5575929b6caaf02aa6993bfc776fca",
       "bytes": 602140,
       "rows": 1763
     },
@@ -114,7 +114,7 @@
       "format": "json",
       "mediatype": "application/json",
       "schema": "schemas/catalog_crosswalk.schema.json",
-      "hash": "b832702189f8bfa929c2e8fd6125c96a6840be5bf9000b5a8bbd40688bf1831d",
+      "hash": "174928d64f1ce0cd3c584acbd499744cee794b2addecb805eda3cd8a72905ad4",
       "bytes": 1296326,
       "rows": 1763
     },
@@ -123,7 +123,7 @@
       "path": "current/manifest.json",
       "format": "json",
       "mediatype": "application/json",
-      "hash": "9be654fd97c23a2853bfd2e83120f7ee429cc4b5ff8f6a430564239645bba013",
+      "hash": "88190d24311b6de54864d75c76c6abb371a2c30d6550ed33e4ac25e461cb879c",
       "bytes": 4575
     }
   ]
