@@ -105,10 +105,10 @@ export async function fetchText(url: string, encoding: 'utf-8' | 'latin1' = 'utf
   return latin1Decoder.decode(buffer);
 }
 
-export function parseAnchors(dom: string): LinkAnchor[] {
+export function parseAnchors(dom: string, baseUrl: string): LinkAnchor[] {
   const anchors = [...dom.matchAll(/<a[^>]+href="([^"]+)"[^>]*>(.*?)<\/a>/gis)];
   return anchors.map(match => ({
-    href: match[1]!,
+    href: new URL(match[1]!, baseUrl).href,
     text: stripHtmlTags(match[2] ?? ''),
   }));
 }
@@ -192,7 +192,7 @@ async function resolveLatestOfficialDocument(
 
   for (let attempt = 0; attempt < budgets.length; attempt += 1) {
     const dom = await renderPageDomWithBudget(registry.official_page_url, budgets[attempt]!);
-    const anchors = parseAnchors(dom);
+    const anchors = parseAnchors(dom, registry.official_page_url);
     const match = selectLatestAnchor(anchors, predicate);
     if (match) return match;
 
