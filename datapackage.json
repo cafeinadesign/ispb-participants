@@ -19,10 +19,10 @@
       "path": "https://www.bcb.gov.br/api/paginasite/sitebcb/estabilidadefinanceira/sistemapagamentosinstantaneos"
     },
     {
-      "path": "https://www.bcb.gov.br/content/estabilidadefinanceira/spi-pdf/participantes-spi-20261229.pdf"
+      "path": "https://www.bcb.gov.br/content/estabilidadefinanceira/spi-pdf/participantes-spi-20261230.pdf"
     },
     {
-      "path": "https://www.bcb.gov.br/content/estabilidadefinanceira/spi/participantes-spi-20261229.csv"
+      "path": "https://www.bcb.gov.br/content/estabilidadefinanceira/spi/participantes-spi-20261230.csv"
     },
     {
       "path": "https://www.bcb.gov.br/estabilidadefinanceira/pix-participantes"
@@ -31,10 +31,10 @@
       "path": "https://www.bcb.gov.br/api/paginasite/sitebcb/estabilidadefinanceira/pix-participantes"
     },
     {
-      "path": "https://www.bcb.gov.br/content/estabilidadefinanceira/participantes_pix_pdf/lista-participantes-instituicoes-em-adesao-pix-20261229.pdf"
+      "path": "https://www.bcb.gov.br/content/estabilidadefinanceira/participantes_pix_pdf/lista-participantes-instituicoes-em-adesao-pix-20261230.pdf"
     },
     {
-      "path": "https://www.bcb.gov.br/content/estabilidadefinanceira/participantes_pix/lista-participantes-instituicoes-em-adesao-pix-20261229.csv"
+      "path": "https://www.bcb.gov.br/content/estabilidadefinanceira/participantes_pix/lista-participantes-instituicoes-em-adesao-pix-20261230.csv"
     }
   ],
   "resources": [
@@ -44,7 +44,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "schema": "schemas/spi_participants.schema.json",
-      "hash": "44c7e55a6e37d66c352dc9455d4dbcde3048c1eae06b13bda5b7b05eaded95fe",
+      "hash": "837f7088afa0d7401637f30a24e1533dcd9acc26d8cb3b766bf391b281c42ca6",
       "bytes": 585176,
       "rows": 835
     },
@@ -54,7 +54,7 @@
       "format": "json",
       "mediatype": "application/json",
       "schema": "schemas/spi_participants.schema.json",
-      "hash": "25d0b6fb93094d397844a17d650c8752ba3617b441c7505cef72fb1395b4f633",
+      "hash": "d52d1d316b3b42c1f7da2545b933efe8cb552946a11fa9758a809e12a9ea1d7a",
       "bytes": 1066372,
       "rows": 835
     },
@@ -64,9 +64,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "schema": "schemas/pix_active_participants.schema.json",
-      "hash": "ae5bf58d679908ea0e067e36c35807d8f3a08cefd7bd9832fe9f6ac0abbb10da",
-      "bytes": 714644,
-      "rows": 851
+      "hash": "442589da9daf3e9a1602d660fd279e8fb93aa6ab510d823ced964ef6d236d713",
+      "bytes": 713839,
+      "rows": 850
     },
     {
       "name": "pix_active_participants_json",
@@ -74,9 +74,9 @@
       "format": "json",
       "mediatype": "application/json",
       "schema": "schemas/pix_active_participants.schema.json",
-      "hash": "3d57384efd789fdfcb983f3c918488b7a09e638f01a5b0ed1af252d5df7c674e",
-      "bytes": 1168456,
-      "rows": 851
+      "hash": "15537c3db957400cff63e4496efa24ef442fd436739179cb772ed6abd45730c9",
+      "bytes": 1167120,
+      "rows": 850
     },
     {
       "name": "pix_in_adhesion_csv",
@@ -84,7 +84,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "schema": "schemas/pix_in_adhesion.schema.json",
-      "hash": "d24326a05f61db5b9396a7f1b86e30ea605947a785bc1a808cd4f6420b970ec9",
+      "hash": "bfd1e47a814c620fce907ab632e5e3fad764ce0ea5adbfd2ade46cc5d9cecb2c",
       "bytes": 12105,
       "rows": 15
     },
@@ -94,7 +94,7 @@
       "format": "json",
       "mediatype": "application/json",
       "schema": "schemas/pix_in_adhesion.schema.json",
-      "hash": "23f18b5f331a9a4c073111af5db6bda6d695dd49051288d678778991832fbc2e",
+      "hash": "54c5e1b44b765314f1ae5d14d4edc432c8a663f6bd5b6f88d2d9bbd802ae32b1",
       "bytes": 19047,
       "rows": 15
     },
@@ -104,9 +104,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "schema": "schemas/catalog_crosswalk.schema.json",
-      "hash": "fca83babddeb6604c8fecadebd1f97ce723265bde102cde45906e48fb37f1015",
-      "bytes": 581011,
-      "rows": 1701
+      "hash": "f01d3aeee52553214d8b48d1b0c46378f183d714520a253bfef1b8d821a76ed5",
+      "bytes": 580666,
+      "rows": 1700
     },
     {
       "name": "catalog_crosswalk_json",
@@ -114,16 +114,16 @@
       "format": "json",
       "mediatype": "application/json",
       "schema": "schemas/catalog_crosswalk.schema.json",
-      "hash": "d4e794af09d678055620c3884b58166376ea124201d215d50339c93d8c41b9d8",
-      "bytes": 1250773,
-      "rows": 1701
+      "hash": "9b9caa79347f3ec7e40630f4979c59c855d169b2cbd2cafd311ac06b178ae95e",
+      "bytes": 1250034,
+      "rows": 1700
     },
     {
       "name": "manifest_json",
       "path": "current/manifest.json",
       "format": "json",
       "mediatype": "application/json",
-      "hash": "c7906b5f09d54317148d7e486b4db84799dee6d57387aea1674e188b5f568a5d",
+      "hash": "ca66d9d313bb8745dc10e9a8e173f1cdead9d9f2acaaee4fd86eac5531494ffc",
       "bytes": 4836
     }
   ]
