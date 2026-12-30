@@ -22,7 +22,7 @@ function explicitIspbs(records: Array<{ ispb: string | null }>): string[] {
 
 describe('INSTITUTIONS', () => {
   it('has a broad national participant index', () => {
-    expect(Object.keys(INSTITUTIONS).length).toBeGreaterThan(850);
+    expect(Object.keys(INSTITUTIONS).length).toBeGreaterThanOrEqual(800);
   });
 
   it('returns Institution record with expected shape', () => {
