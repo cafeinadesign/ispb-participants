@@ -1,69 +1,69 @@
 {
-  "snapshot_date": "2026-12-31",
-  "collected_at": "2026-12-31T17:16:37.572Z",
+  "snapshot_date": "2027-01-01",
+  "collected_at": "2027-01-01T17:30:15.296Z",
   "source_urls": {
     "spi_participants": [
       "https://www.bcb.gov.br/estabilidadefinanceira/sistemapagamentosinstantaneos",
       "https://www.bcb.gov.br/api/paginasite/sitebcb/estabilidadefinanceira/sistemapagamentosinstantaneos",
-      "https://www.bcb.gov.br/content/estabilidadefinanceira/spi-pdf/participantes-spi-20261231.pdf",
-      "https://www.bcb.gov.br/content/estabilidadefinanceira/spi/participantes-spi-20261231.csv"
+      "https://www.bcb.gov.br/content/estabilidadefinanceira/spi-pdf/participantes-spi-20270101.pdf",
+      "https://www.bcb.gov.br/content/estabilidadefinanceira/spi/participantes-spi-20270101.csv"
     ],
     "pix_active_participants": [
       "https://www.bcb.gov.br/estabilidadefinanceira/pix-participantes",
       "https://www.bcb.gov.br/api/paginasite/sitebcb/estabilidadefinanceira/pix-participantes",
-      "https://www.bcb.gov.br/content/estabilidadefinanceira/participantes_pix_pdf/lista-participantes-instituicoes-em-adesao-pix-20261231.pdf",
-      "https://www.bcb.gov.br/content/estabilidadefinanceira/participantes_pix/lista-participantes-instituicoes-em-adesao-pix-20261231.csv"
+      "https://www.bcb.gov.br/content/estabilidadefinanceira/participantes_pix_pdf/lista-participantes-instituicoes-em-adesao-pix-20270101.pdf",
+      "https://www.bcb.gov.br/content/estabilidadefinanceira/participantes_pix/lista-participantes-instituicoes-em-adesao-pix-20270101.csv"
     ],
     "pix_in_adhesion": [
       "https://www.bcb.gov.br/estabilidadefinanceira/pix-participantes",
       "https://www.bcb.gov.br/api/paginasite/sitebcb/estabilidadefinanceira/pix-participantes",
-      "https://www.bcb.gov.br/content/estabilidadefinanceira/participantes_pix_pdf/lista-participantes-instituicoes-em-adesao-pix-20261231.pdf",
-      "https://www.bcb.gov.br/content/estabilidadefinanceira/participantes_pix/lista-participantes-instituicoes-em-adesao-pix-20261231.csv"
+      "https://www.bcb.gov.br/content/estabilidadefinanceira/participantes_pix_pdf/lista-participantes-instituicoes-em-adesao-pix-20270101.pdf",
+      "https://www.bcb.gov.br/content/estabilidadefinanceira/participantes_pix/lista-participantes-instituicoes-em-adesao-pix-20270101.csv"
     ],
     "catalog_crosswalk": [
       "https://www.bcb.gov.br/estabilidadefinanceira/sistemapagamentosinstantaneos",
       "https://www.bcb.gov.br/api/paginasite/sitebcb/estabilidadefinanceira/sistemapagamentosinstantaneos",
-      "https://www.bcb.gov.br/content/estabilidadefinanceira/spi-pdf/participantes-spi-20261231.pdf",
-      "https://www.bcb.gov.br/content/estabilidadefinanceira/spi/participantes-spi-20261231.csv",
+      "https://www.bcb.gov.br/content/estabilidadefinanceira/spi-pdf/participantes-spi-20270101.pdf",
+      "https://www.bcb.gov.br/content/estabilidadefinanceira/spi/participantes-spi-20270101.csv",
       "https://www.bcb.gov.br/estabilidadefinanceira/pix-participantes",
       "https://www.bcb.gov.br/api/paginasite/sitebcb/estabilidadefinanceira/pix-participantes",
-      "https://www.bcb.gov.br/content/estabilidadefinanceira/participantes_pix_pdf/lista-participantes-instituicoes-em-adesao-pix-20261231.pdf",
-      "https://www.bcb.gov.br/content/estabilidadefinanceira/participantes_pix/lista-participantes-instituicoes-em-adesao-pix-20261231.csv",
+      "https://www.bcb.gov.br/content/estabilidadefinanceira/participantes_pix_pdf/lista-participantes-instituicoes-em-adesao-pix-20270101.pdf",
+      "https://www.bcb.gov.br/content/estabilidadefinanceira/participantes_pix/lista-participantes-instituicoes-em-adesao-pix-20270101.csv",
       "https://www.bcb.gov.br/estabilidadefinanceira/pix-participantes",
       "https://www.bcb.gov.br/api/paginasite/sitebcb/estabilidadefinanceira/pix-participantes",
-      "https://www.bcb.gov.br/content/estabilidadefinanceira/participantes_pix_pdf/lista-participantes-instituicoes-em-adesao-pix-20261231.pdf",
-      "https://www.bcb.gov.br/content/estabilidadefinanceira/participantes_pix/lista-participantes-instituicoes-em-adesao-pix-20261231.csv"
+      "https://www.bcb.gov.br/content/estabilidadefinanceira/participantes_pix_pdf/lista-participantes-instituicoes-em-adesao-pix-20270101.pdf",
+      "https://www.bcb.gov.br/content/estabilidadefinanceira/participantes_pix/lista-participantes-instituicoes-em-adesao-pix-20270101.csv"
     ]
   },
   "source_publication_dates": {
-    "spi_participants": "2026-12-31",
-    "pix_active_participants": "2026-12-31",
-    "pix_in_adhesion": "2026-12-31",
+    "spi_participants": "2027-01-01",
+    "pix_active_participants": "2027-01-01",
+    "pix_in_adhesion": "2027-01-01",
     "catalog_crosswalk": null
   },
   "dataset_hashes": {
     "spi_participants": {
-      "csv_sha256": "0b93b0d9e31bfd7604ea7d1b5f37743c312720bf0d19c42dc7db6f81618cdecc",
-      "json_sha256": "b1c0ef246073b03f171c59996c25bcf883e6a059219d24ba42fa2de6229c38ce"
+      "csv_sha256": "69bedb7eefa1ae0547219217dfc7226f8b41dc84c6fc5861fd5d7729c3e0232a",
+      "json_sha256": "9cc0ebdd2171a76496314b5e6b7828b8d8d0823c27ec21841fcdd2bae554602e"
     },
     "pix_active_participants": {
-      "csv_sha256": "9cc5d3c068638898e8c471f5bbd39893623537326bccc9158619038e50c63283",
-      "json_sha256": "14e759056dac05326c40df9958a85671255d5137e69c205ac4eb7b53a1a09dc4"
+      "csv_sha256": "8feda639ed3087e08f100e49145e8d76dfd2edb2b10e32ad8fabb8b3d0975446",
+      "json_sha256": "4d9b780674d06cdc928449a50768184e580e4e058617269f68100f5003e3e253"
     },
     "pix_in_adhesion": {
-      "csv_sha256": "9b3124965e793933969fbb07bd9f6a32a665a418272e758cb61fba05e2ed058e",
-      "json_sha256": "a0530ac2ce05690093ced45a3e6e158ea8a90763b4bc00e944ca7ccc056a2d62"
+      "csv_sha256": "4628aadfaaa9b7355376839d0a5fca16bd0b64b8061fe253bfa58ea215117c44",
+      "json_sha256": "f05736e52ade0d798e59afcac29afec3614f34e91753b2941921ca1295e72158"
     },
     "catalog_crosswalk": {
-      "csv_sha256": "897fe55588b845efbc723dc90f40b3c9adfc41a391eeac77988f792a97362e86",
-      "json_sha256": "bcd2f4cc4fd816a4bd3eb877e0ef8a331b2b685e84048e65223b163da28de3f2"
+      "csv_sha256": "8c20c8b1cda391c48b12b70c2b572a27deea422bfc1b6c9e10955e7b2e8a3248",
+      "json_sha256": "5246a22a2f33f59e24fe6324aa2731b52d084e2442c488cff5373d69c45ad2aa"
     }
   },
   "record_counts": {
     "spi_participants": 834,
     "pix_active_participants": 850,
-    "pix_in_adhesion": 15,
-    "catalog_crosswalk": 1699
+    "pix_in_adhesion": 14,
+    "catalog_crosswalk": 1698
   },
   "schema_versions": {
     "spi_participants": "1.0.0",

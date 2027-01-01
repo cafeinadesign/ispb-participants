@@ -4,6 +4,7 @@ Cada subdiretorio em `snapshots/YYYY-MM-DD/` representa um snapshot imutavel do 
 
 | Snapshot | SPI | Pix ativos | Pix em adesao | Crosswalk | Validation |
 | --- | ---: | ---: | ---: | ---: | --- |
+| 2027-01-01 | 834 | 850 | 14 | 1698 | passed |
 | 2026-12-31 | 834 | 850 | 15 | 1699 | passed |
 | 2026-12-30 | 835 | 850 | 15 | 1700 | passed |
 | 2026-12-29 | 835 | 851 | 15 | 1701 | passed |
