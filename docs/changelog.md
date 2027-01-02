@@ -2,6 +2,15 @@
 
 Snapshots do catalogo derivado. Cada entrada descreve a promocao bem-sucedida de um snapshot para o repositorio.
 
+## 2027-01-02
+
+- Collected at: 2027-01-02T16:21:28.997Z
+- spi_participants: 834
+- pix_active_participants: 850
+- pix_in_adhesion: 14
+- catalog_crosswalk: 1698
+- Warnings: 1
+
 ## 2027-01-01
 
 - Collected at: 2027-01-01T17:30:15.296Z
@@ -237,12 +246,4 @@ Snapshots do catalogo derivado. Cada entrada descreve a promocao bem-sucedida de
 - pix_active_participants: 885
 - pix_in_adhesion: 19
 - catalog_crosswalk: 1772
-
-## 2026-09-22
-
-- Collected at: 2026-09-22T14:02:31.738Z
-- spi_participants: 869
-- pix_active_participants: 885
-- pix_in_adhesion: 19
-- catalog_crosswalk: 1773
 
